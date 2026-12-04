@@ -27,8 +27,8 @@ FORMAT / AUDIENCE / TONE: A clear, numbered step-by-step guide tailored for a be
 | Gemini | after | 5 | 5 | 4 | 4 |
 | Claude | before | 2 | 3 | 1 | 2 |
 | Claude | after | 3 | 3 | 2 | 3 |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| Copilot | before | 2 | 1 | 1 | 2 |
+| Copilot | after | 3 | 2 | 2 | 3 |
 
 ## Failure observed
 
