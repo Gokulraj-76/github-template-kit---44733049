@@ -6,7 +6,7 @@
 ```
 paste the original prompt here
 ```
-1.get a simple explanation of how the stock market works for firstyear student.
+1.get a simple explanation of how to edit videos for beginners.
 Weak prompt :"Teach me to edit a travel video"
 
 ## Improved prompt (after)
