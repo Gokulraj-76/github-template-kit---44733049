@@ -444,3 +444,7 @@ Deployment is not marked complete in this README.
 ## 17. Expected Outcome
 
 The project provides a transaction-monitoring demonstration that combines deterministic, rule-based detection with AI-generated explanations. Pandas controls which transactions are flagged and their risk levels; Groq helps reviewers understand the supplied rule results. The Streamlit interface brings together the dashboard, search tools, visual summaries, and downloadable reports.
+
+
+
+
