@@ -4,6 +4,10 @@ A Streamlit mini-project that uses **Pandas-based rules** to identify unusual ca
 
 > **Important:** A flagged transaction is not necessarily fraud. The application highlights activity for human review; it does not make a fraud determination.
 
+
+https://github.com/user-attachments/assets/2cd72bda-16c8-4915-b0b6-eb1e508a4b77
+
+
 ## 1. Project Status
 
 The core application and automated tests have been implemented.
